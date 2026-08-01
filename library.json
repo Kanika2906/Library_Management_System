@@ -1,0 +1,50 @@
+{
+    "books": [
+        {
+            "id": "B-FSNXJ",
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "total_copies": 23,
+            "available_copies": 23,
+            "added_on": "2026-07-14 00:09:00"
+        },
+        {
+            "id": "B-C1C1L",
+            "title": "The Blue Umbrella",
+            "author": "Ruskin Bond",
+            "total_copies": 23,
+            "available_copies": 23,
+            "added_on": "2026-07-14 00:11:00"
+        },
+        {
+            "id": "B-LYJY1",
+            "title": "Ramayana",
+            "author": "Maharishi Valmiki",
+            "total_copies": 35,
+            "available_copies": 35,
+            "added_on": "2026-08-01 18:32:07"
+        },
+        {
+            "id": "B-Z4ORP",
+            "title": "Malgudi Days",
+            "author": "R. K. Narayan",
+            "total_copies": 12,
+            "available_copies": 12,
+            "added_on": "2026-08-01 18:33:26"
+        }
+    ],
+    "members": [
+        {
+            "member_id": "M-G4V2N",
+            "name": "kanika",
+            "email": "kanika@gmail.com",
+            "borrowed": []
+        },
+        {
+            "member_id": "M-XOPV5",
+            "name": "Vandana",
+            "email": "vandana@gmail.com",
+            "borrowed": []
+        }
+    ]
+}
